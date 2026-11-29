@@ -4,7 +4,7 @@ Microkernel for modular, performant operating systems
 
 [![docs](https://img.shields.io/badge/docs-master-blue.svg)](https://docs.rs/redox_syscall/latest/syscall/)
 [![SLOCs counter](https://tokei.rs/b1/github/redox-os/kernel?category=code)](https://github.com/XAMPPRocky/tokei)
-[![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![GPL-2.0-or-later licensed](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](./LICENSE)
 
 ## Requirements
 
@@ -72,3 +72,9 @@ To learn how to do development with this system component inside the Redox build
 To build this system component you need to download the Redox build system, you can learn how to do it on the [Building Redox](https://doc.redox-os.org/book/podman-build.html) page.
 
 This is necessary because they only work with cross-compilation to a Redox virtual machine, but you can do some testing from Linux.
+
+## License
+
+Kryo is licensed under the GNU General Public License, version 2 or (at your option) any later version (`GPL-2.0-or-later`). See [LICENSE](./LICENSE) for the full GPLv2 text.
+
+Kryo is derived from the Redox kernel. The original MIT license and copyright notice for Redox-derived code are preserved in [LICENSES/Redox-MIT.txt](./LICENSES/Redox-MIT.txt).
