@@ -2,8 +2,8 @@
 resolver = "3"
 
 [package]
-name = "kernel"
-version = "0.5.12"
+name = "kryo"
+version = "0.0.1"
 build = "build.rs"
 edition = "2024"
 license = "GPL-2.0-or-later"
